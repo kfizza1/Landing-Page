@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aurum — Intelligent Analytics</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav id="nav">
+  <a href="#" class="nav-logo">Aurum</a>
+  <ul class="nav-links">
+    <li><a href="#features">Features</a></li>
+    <li><a href="#how">How it works</a></li>
+    <li><a href="#pricing">Pricing</a></li>
+    <li><a href="#testimonials">Clients</a></li>
+  </ul>
+  <a href="#cta" class="nav-cta">Request access</a>
+  <button class="hamburger" id="hamburger" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <ul>
+    <li><a href="#features" class="menu-link">Features</a></li>
+    <li><a href="#how" class="menu-link">How it works</a></li>
+    <li><a href="#pricing" class="menu-link">Pricing</a></li>
+    <li><a href="#testimonials" class="menu-link">Clients</a></li>
+  </ul>
+  <a href="#cta" class="mobile-menu-cta menu-link">Request access</a>
+</div>
+
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <p class="hero-eyebrow">Precision Analytics Platform</p>
+  <h1>Data that speaks with <em>clarity</em></h1>
+  <p class="hero-sub">Aurum transforms complex enterprise data into elegant intelligence — enabling decisions of consequence with unmatched precision and grace.</p>
+  <div class="hero-actions">
+    <a href="#cta" class="btn-primary">Begin your journey</a>
+    <a href="#features" class="btn-ghost">Explore features</a>
+    <span class="hero-badge">Live for 340+ enterprises</span>
+  </div>
+  <div class="hero-visual">
+    <div class="dashboard">
+      <div class="dash-bar">
+        <div class="dash-dot" style="background:#FF5F57"></div>
+        <div class="dash-dot" style="background:#FEBC2E"></div>
+        <div class="dash-dot" style="background:#28C840"></div>
+        <span style="margin-left:1rem;font-size:0.7rem;color:var(--muted);letter-spacing:0.1em">Aurum — Intelligence Dashboard</span>
+      </div>
+      <div class="dash-body">
+        <div class="dash-stat">
+          <div class="dash-stat-label">Revenue Forecast</div>
+          <div class="dash-stat-val">$4.2M</div>
+          <div class="dash-stat-delta">↑ 18.4% vs last quarter</div>
+        </div>
+        <div class="dash-stat">
+          <div class="dash-stat-label">Accuracy Score</div>
+          <div class="dash-stat-val">97.3%</div>
+          <div class="dash-stat-delta">↑ 2.1% improvement</div>
+        </div>
+        <div class="dash-stat">
+          <div class="dash-stat-label">Active Models</div>
+          <div class="dash-stat-val">128</div>
+          <div class="dash-stat-delta">↑ 12 added this week</div>
+        </div>
+        <div class="dash-chart-area">
+          <div class="chart-label">Pipeline velocity · Last 12 months</div>
+          <div class="bars" id="bars"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div id="logos">
+  <p class="logos-label">Trusted by leading enterprises</p>
+  <div class="logos-row">
+    <span class="logo-item">Meridian</span>
+    <span class="logo-item">Altos Corp</span>
+    <span class="logo-item">Veyron</span>
+    <span class="logo-item">Solstice</span>
+    <span class="logo-item">Nuvola</span>
+  </div>
+</div>
+
+<section id="features">
+  <div class="features-head reveal">
+    <p class="section-label">Platform capabilities</p>
+    <h2>Engineered for enterprises that demand <em>excellence</em></h2>
+  </div>
+  <div class="features-grid reveal">
+    <div class="feat-card">
+      <div class="feat-icon"><svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 16l4-4 4 4 4-6"/></svg></div>
+      <h3>Predictive Intelligence</h3>
+      <p>ML-powered forecasting models trained on your proprietary data, delivering precision that static dashboards cannot approach.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg></div>
+      <h3>Real-time Processing</h3>
+      <p>Sub-millisecond query latency across petabyte-scale datasets. Insights surface the moment they matter, never a moment after.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div>
+      <h3>Unified Data Layer</h3>
+      <p>Seamlessly consolidate warehouses, lakes, and streams into a single pane of truth — without custom pipelines or engineering overhead.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+      <h3>Enterprise Security</h3>
+      <p>SOC 2 Type II and ISO 27001 certified. Row-level encryption, granular RBAC, and complete audit trails as standard.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98M15.41 6.51l-6.82 3.98"/></svg></div>
+      <h3>Collaborative Workspaces</h3>
+      <p>Shared canvases where analysts, executives, and operators align around the same evidence — from anywhere, on any device.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/></svg></div>
+      <h3>No-Code Automation</h3>
+      <p>Build sophisticated alert logic, scheduled reports, and cross-system workflows with a visual editor — no engineering resources required.</p>
+    </div>
+  </div>
+</section>
+
+<section id="how">
+  <div class="how-inner">
+    <div class="how-head reveal">
+      <p class="section-label">The process</p>
+      <h2>From raw data to refined <em>decisions</em></h2>
+    </div>
+    <div class="steps reveal">
+      <div class="step">
+        <div class="step-num">01</div>
+        <h4>Connect your sources</h4>
+        <p>One-click integrations with 200+ data sources — warehouses, CRMs, ERPs, and custom APIs — live in minutes.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">02</div>
+        <h4>Model your reality</h4>
+        <p>Define your business semantics once. Aurum unifies metrics, dimensions, and hierarchies across every source.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">03</div>
+        <h4>Surface intelligence</h4>
+        <p>AI-generated insights, proactive anomaly alerts, and executive narratives delivered before you think to ask.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">04</div>
+        <h4>Act with precision</h4>
+        <p>Push decisions directly to downstream systems — CRMs, ticketing tools, and operational platforms — closing the loop.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="pricing">
+  <div class="pricing-head reveal">
+    <p class="section-label">Investment</p>
+    <h2>Transparent pricing, <em>extraordinary</em> return</h2>
+  </div>
+  <div class="pricing-grid reveal">
+    <div class="price-card">
+      <p class="price-badge">Foundation</p>
+      <h3>Essentials</h3>
+      <p style="font-size:0.82rem;color:var(--muted)">For growing teams beginning their data journey.</p>
+      <div class="price-amount"><sup>$</sup>299</div>
+      <p class="price-period">per month, billed annually</p>
+      <div class="price-divider"></div>
+      <ul class="price-features">
+        <li>Up to 10 data sources</li>
+        <li>5 analyst seats</li>
+        <li>Standard dashboards</li>
+        <li>Email alerts</li>
+        <li>Community support</li>
+      </ul>
+      <button class="price-btn price-btn-outline">Get started</button>
+    </div>
+    <div class="price-card featured">
+      <p class="price-badge" style="display:flex;align-items:center;gap:0.5rem">
+        <span style="width:5px;height:5px;border-radius:50%;background:var(--gold);display:inline-block"></span>
+        Most chosen
+      </p>
+      <h3>Professional</h3>
+      <p style="font-size:0.82rem;color:var(--muted)">For enterprises demanding advanced capabilities.</p>
+      <div class="price-amount"><sup>$</sup>899</div>
+      <p class="price-period">per month, billed annually</p>
+      <div class="price-divider"></div>
+      <ul class="price-features">
+        <li>Unlimited data sources</li>
+        <li>25 analyst seats</li>
+        <li>Predictive models &amp; AI</li>
+        <li>Custom alerting logic</li>
+        <li>Dedicated success manager</li>
+        <li>SLA-backed uptime</li>
+      </ul>
+      <button class="price-btn price-btn-gold">Begin your journey</button>
+    </div>
+    <div class="price-card">
+      <p class="price-badge">Bespoke</p>
+      <h3>Enterprise</h3>
+      <p style="font-size:0.82rem;color:var(--muted)">Tailored for complex, regulated organisations.</p>
+      <div class="price-amount" style="font-size:2rem;padding-top:0.4rem">Custom</div>
+      <p class="price-period">volume discounts available</p>
+      <div class="price-divider"></div>
+      <ul class="price-features">
+        <li>Unlimited everything</li>
+        <li>Private cloud deployment</li>
+        <li>Custom AI model training</li>
+        <li>White-label option</li>
+        <li>24/7 premium support</li>
+        <li>Executive business reviews</li>
+      </ul>
+      <button class="price-btn price-btn-outline">Contact us</button>
+    </div>
+  </div>
+</section>
+
+<section id="testimonials">
+  <div class="testi-inner">
+    <div class="reveal">
+      <p class="section-label">Client voices</p>
+      <h2>What our clients <em>say</em></h2>
+    </div>
+    <div class="testi-grid reveal">
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p class="testi-quote">"Aurum replaced four separate analytics tools and a team of BI analysts. The clarity it brought to our board reporting alone justified the investment tenfold."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">JW</div>
+          <div><div class="testi-name">James Whitmore</div><div class="testi-role">CFO, Meridian Capital</div></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p class="testi-quote">"We went from weekly reports to real-time intelligence. Aurum's predictive models caught a $2.3M inventory anomaly 11 days before it would have impacted production."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">SL</div>
+          <div><div class="testi-name">Sophia Laurent</div><div class="testi-role">COO, Veyron Logistics</div></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p class="testi-quote">"The elegance of the interface belies just how powerful the underlying engine is. Our data team calls it the only tool they've ever actually enjoyed using."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">DK</div>
+          <div><div class="testi-name">Daniel Kim</div><div class="testi-role">Head of Data, Altos Corp</div></div>
+        </div>
+      </div>
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <p class="testi-quote">"Implementation took three days, not three months. Aurum's team understood our data model immediately, and we were generating insight within the first week."</p>
+        <div class="testi-author">
+          <div class="testi-avatar">AR</div>
+          <div><div class="testi-name">Amara Reyes</div><div class="testi-role">VP Engineering, Nuvola</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="cta">
+  <p class="section-label reveal">Join the vanguard</p>
+  <h2 class="reveal">Ready to elevate your <em>intelligence</em>?</h2>
+  <p class="reveal">Join 340 enterprises already operating with clarity. Your first 30 days are on us — no credit card required.</p>
+  <div class="hero-actions reveal">
+    <a href="#" class="btn-primary">Request access</a>
+    <a href="#" class="btn-ghost">Schedule a demo</a>
+  </div>
+</section>
+
+<footer>
+  <span class="footer-logo">Aurum</span>
+  <ul class="footer-links">
+    <li><a href="#">Privacy</a></li>
+    <li><a href="#">Terms</a></li>
+    <li><a href="#">Security</a></li>
+    <li><a href="#">Status</a></li>
+    <li><a href="#">Blog</a></li>
+  </ul>
+  <span class="footer-copy">© 2025 Aurum Analytics, Inc.</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
